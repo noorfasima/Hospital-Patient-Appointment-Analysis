@@ -1,0 +1,46 @@
+# Hospital & Patient Appointment Analysis
+
+## Project Overview
+An interactive Excel dashboard developed to analyze hospital appointments and patient visit patterns. The project provides insights into appointment status, department performance, patient visit types, waiting times, and billing.
+
+## Objectives
+- Analyze total and completed appointments.
+- Understand appointment cancellation rates.
+- Compare appointment volumes across departments.
+- Evaluate average patient waiting times.
+- Analyze patient visit types.
+- Compare billing amounts across departments.
+
+## Tools Used
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Excel Formulas
+- Excel Dashboard
+
+## Key Performance Indicators (KPIs)
+- Total Appointments
+- Completed Appointments
+- Cancellation Rate
+- Total Bill Amount
+
+## Dashboard Visualizations
+1. Monthly Appointment Trend
+2. Appointment Status
+3. Appointments by Department
+4. Average Waiting Time by Department
+5. Appointments by Visit Type
+6. Total Bill Amount by Department
+
+## Key Features
+- Interactive dashboard
+- Formula-linked KPI cards
+- PivotTable-based analysis
+- Visual representation of hospital appointment data
+
+## Project Files
+- Excel dashboard workbook
+- Dashboard screenshot
+
+## Conclusion
+This project demonstrates the use of Microsoft Excel for data cleaning, analysis, visualization, and interactive dashboard development in a healthcare appointment management scenario.
